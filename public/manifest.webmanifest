@@ -1,0 +1,10 @@
+{
+  "name": "Multi-ID Card A4 Print & Layout Studio",
+  "short_name": "ID Print Studio",
+  "description": "100% client-side ID card cropping and print-accurate A4 layout studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f5f9",
+  "theme_color": "#0f172a",
+  "icons": []
+}

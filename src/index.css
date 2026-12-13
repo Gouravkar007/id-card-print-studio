@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/*
+ * Print-accurate stylesheet rules.
+ * Strips all UI chrome and renders only exact physical millimeter (`mm`) sheets.
+ */
+@media print {
+  @page {
+    margin: 0;
+  }
+
+  html,
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .print-sheet:last-child {
+    page-break-after: auto !important;
+  }
+}
