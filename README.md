@@ -158,6 +158,6 @@ See [next_level_vision.md](./next_level_vision.md) for the full brainstorm and u
 
 <div align="center">
 
-Made by **Gourav Goel** · See [LICENSE](./LICENSE) for details.
+Made by **Gouravkar** · See [LICENSE](./LICENSE) for details.
 
 </div>
